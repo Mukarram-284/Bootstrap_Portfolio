@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap website</title>
+    <link rel="stylesheet" href="assests/css/bootstrapsite.css">
+    <link rel="stylesheet" type="text/css" href="assests/plugins/bootstrap-5.2.3-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assests/plugins/fontawesome-6.4.2/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="assests/plugins/owl_carousle/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css " href="assests/plugins/owl_carousle/owl.theme.default.min.css">
+</head>
+
+<body data-bs-spy="scroll" data--bs-target=".navbar" data-bs-offset="70">
+
+    <!-- START TOP NAV-->
+    <div class="top-nav" id="home">
+        <div class="container">
+
+            <div class="row justify-content-between">
+                <div class="col-auto">
+                    <p> <i class="fa-solid fa-envelope"></i> mukarram2284@gmail.com</p>
+                    <p><i class="fa-solid fa-phone-volume"></i> (+92) 345 0765 987</p>
+                </div>
+
+                <div class="col-auto social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- END TOP NAV-->
+
+    <!-- START MAIN MENU-->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">THE RISE <span class="dot">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active " href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  " href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#reviews">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#blog">Blog</a>
+                    </li>
+                    <!-- <a href="#" data--bs-target="modal" data-bs-toggle="#contact_form"
+                        class="btn btn-brand ms-lg-3">Contact</a> -->
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#contact_form"
+                        class="btn btn-brand ms-lg-3">Contact</a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- END MAIN MENU-->
+
+    <!-- START CAROUSEL-->
+    <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="assests/img/slider/slide1.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="assests/img/slider/slide2.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assests/img/slider/slide3.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!--END CAROUSEL-->
+
+
+    <!--START ABOUT-->
+    <section id="about">
+        <div class="container">
+            <div class="row justify-content-between align-items-start">
+                <div class="col-lg-6">
+                    <div class="info-box">
+                        <img src="assests/img/icon6.png" alt="">
+                        <div class="ms-4">
+                            <h5>Digital Market</h5>
+                            <p>It is a long established fact that a reader <br> will be distracted
+                                content of a page</p>
+                        </div>
+                    </div>
+                    <div class="info-box mt-4">
+                        <img src="assests/img/icon4.png" alt="">
+                        <div class="ms-4">
+                            <h5>E-mail Marketing</h5>
+                            <p>It is a long established fact that areader wil be <br> distracted by the reliable
+                                content of a page</p>
+                        </div>
+                    </div>
+                    <div class="info-box mt-4">
+                        <img src="assests/img/icon5.png" alt="">
+                        <div class="ms-4">
+                            <h5>Buisness Marketing</h5>
+                            <p>It is a long established fact that areader wil be <br> distracted by the reliable
+                                content of a page</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <img src="assests/img/about.png" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--END ABOUT-->
+
+
+    <!-- START MILESTONE -->
+    <section id="milestone">
+        <div class="container">
+            <div class="row text-center justify-content-center gy-4 ">
+                <div class="col-lg-2  col-sm-6">
+                    <h1 class="display-4" style="font-weight: bold;">90K+</h1>
+                    <p class="mb-0">Happy Clients</p>
+                </div>
+                <div class="col-lg-2  col-sm-6">
+                    <h1 class="display-4" style="font-weight: bold;">45M</h1>
+                    <p class="mb-0">Lines of codes</p>
+                </div>
+                <div class="col-lg-2  col-sm-6">
+                    <h1 class="display-4" style="font-weight: bold;">190</h1>
+                    <p class="mb-0">Total Downloads</p>
+                </div>
+                <div class="col-lg-2  col-sm-6">
+                    <h1 class="display-4" style="font-weight: bold;">380K+</h1>
+                    <p class="mb-0">Youtube Subscribers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--END MILESTONE-->
+
+
+    <!-- START SERVICES -->
+    <section id="services" class="text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="intro">
+                        <h6>Our Services</h6>
+                        <h1>What We Do?</h1>
+                        <p class="mx-auto">Contrary to popular belief, Lorem Ipsum <br> is not simply random text. It
+                            has
+                            roots in a piece <br> of classical Latin literature from 45 BC, making it over 2000 years
+                            old.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service">
+                        <img src="assests/img/icon1.png" alt="">
+                        <h5>Digital Marketing</h5>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                            classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service">
+                        <img src="assests/img/icon2.png" alt="">
+                        <h5>Logo Designing</h5>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                            classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service">
+                        <img src="assests/img/icon3.png" alt="">
+                        <h5>Business Consulting</h5>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                            classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service">
+                        <img src="assests/img/icon4.png" alt="">
+                        <h5>Video Graphy</h5>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                            classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service">
+                        <img src="assests/img/icon5.png" alt="">
+                        <h5>Brand Identity</h5>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                            classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service">
+                        <img src="assests/img/icon6.png" alt="">
+                        <h5>Ethical Hacking</h5>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                            classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- END SERVICES -->
+
+
+    <!--START PROJECTS-->
+    <section class="bg-light" id="portfolio">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="intro">
+                        <h6>Work</h6>
+                        <h1>Successful Projects</h1>
+                        <p class="mx-auto">Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                            roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div id="projects-slider" class="owl-theme owl-carousel">
+                <div class="project">
+                    <div class="overlay"></div>
+                    <img src="assests/img/project1.jpg" alt="Project 1">
+                    <div class="content">
+                        <h2>Consulting Marketing</h2>
+                        <h6>Website Design</h6>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="overlay"></div>
+                    <img src="assests/img/project2.jpg" alt="Project 2">
+                    <div class="content">
+                        <h2>Consulting Marketing</h2>
+                        <h6>Website Design</h6>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="overlay"></div>
+                    <img src="assests/img/project3.jpg" alt="Project 3">
+                    <div class="content">
+                        <h2>Consulting Marketing</h2>
+                        <h6>Website Design</h6>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="overlay"></div>
+                    <img src="assests/img/project4.jpg" alt="Project 4">
+                    <div class="content">
+                        <h2>Consulting Marketing</h2>
+                        <h6>Website Design</h6>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="overlay"></div>
+                    <img src="assests/img/project5.jpg" alt="Project 5">
+                    <div class="content">
+                        <h2>Consulting Marketing</h2>
+                        <h6>Website Design</h6>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--END PROJECTS-->
+
+    <!--START TEAM-->
+    <section id="team">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="intro">
+                        <h6>Team</h6>
+                        <h1>Team Members</h1>
+                        <p class="mx-auto">Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                            roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="row  justify-content-center">
+                <div class="col-lg-4 col-md-8">
+                    <div class="team-membar">
+                        <div class="image">
+                            <img src="assests/img/team_1.jpg" alt="" srcset="">
+                            <div class="social-icons">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                                <i class="fa-brands fa-pinterest"></i>
+                            </div>
+                            <div class="overlay"></div>
+                        </div>
+                        <h5>Kevin george</h5>
+                        <p>Marketing Coordinator</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-8">
+                    <div class="team-membar">
+                        <div class="image">
+                            <img src="assests/img/team_2.jpg" alt="" srcset="">
+                            <div class="social-icons">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                                <i class="fa-brands fa-pinterest"></i>
+                            </div>
+                            <div class="overlay"></div>
+                        </div>
+                        <h5>George larbrl</h5>
+                        <p>Ethical Hacker</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-8">
+                    <div class="team-membar">
+                        <div class="image">
+                            <img src="assests/img/team_3.jpg" alt="" srcset="">
+                            <div class="social-icons">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <i class="fa-brands fa-instagram"></i>
+                                <i class="fa-brands fa-pinterest"></i>
+                            </div>
+                            <div class="overlay"></div>
+                        </div>
+                        <h5>Jobindn</h5>
+                        <p>Software Develpor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- END TEAM-->
+
+    <!--START TESTEMONIAL-->
+    <section class="bg-light" id="reviews">
+
+        <div class="owl-theme  owl-carousel reviews-slider container">
+            <div class="review">
+                <div class="person">
+                    <img src="assests/img/team_1.jpg" alt="">
+                    <h5>John Joe</h5>
+                    <small>Market Develpoment Maneger</small>
+                </div>
+                <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis dolorem hic necessitatibus
+                    numquam corrupti quo tenetur delectus non maiores incidunt? Iste possimus tenetur sequi quae
+                    voluptas illo perferendis dolor praesentium! Lorem ipsum dolor sit amet consectetur, adipisicing
+                    elit. Exercitationem quaerat mollitia!</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+            <div class="review">
+                <div class="person">
+                    <img src="assests/img/team_2.jpg" alt="">
+                    <h5>John Joe</h5>
+                    <small>Market Develpoment Maneger</small>
+                </div>
+                <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis dolorem hic necessitatibus
+                    numquam corrupti quo tenetur delectus non maiores incidunt? Iste possimus tenetur sequi quae
+                    voluptas illo perferendis dolor praesentium! Lorem ipsum dolor sit amet consectetur, adipisicing
+                    elit. Exercitationem quaerat mollitia!</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+            <div class="review">
+                <div class="person">
+                    <img src="assests/img/team_3.jpg" alt="">
+                    <h5>John Joe</h5>
+                    <small>Market Develpoment Maneger</small>
+                </div>
+                <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis dolorem hic necessitatibus
+                    numquam corrupti quo tenetur delectus non maiores incidunt? Iste possimus tenetur sequi quae
+                    voluptas illo perferendis dolor praesentium! Lorem ipsum dolor sit amet consectetur, adipisicing
+                    elit. Exercitationem quaerat mollitia!</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- END TESTIMONIAL -->
+
+
+    <!-- START BLOG POSTS -->
+    <section id="blog">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="intro">
+                        <h6>Blog</h6>
+                        <h1>Blog Posts</h1>
+                        <p class="mx-auto">Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                            roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <article class="blog-post">
+                        <img src="assests/img/project5.jpg" alt="" srcset="">
+                        <a href="# " class="tag">Web Design</a>
+                        <div class="content">
+                            <small>01Dec,2022</small>
+                            <h5>Web Design trends in 2022</h5>
+                            <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                roots in a piece of classical Latin literature from 45 BC, making it over 2000 years
+                                old.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="blog-post">
+                        <img src="assests/img/project4.jpg" alt="" srcset="">
+                        <a href="# " class="tag">Programming</a>
+                        <div class="content">
+                            <small>01Dec,2022</small>
+                            <h5>Web Design trends in 2022</h5>
+                            <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                roots in a piece of classical Latin literature from 45 BC, making it over 2000 years
+                                old.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="blog-post">
+                        <img src="assests/img/project2.jpg" alt="" srcset="">
+                        <a href="# " class="tag">Marketing</a>
+                        <div class="content">
+                            <small>01Dec,2022</small>
+                            <h5>Web Design trends in 2022</h5>
+                            <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                roots in a piece of classical Latin literature from 45 BC, making it over 2000 years
+                                old.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--END BLOGS-->
+
+
+    <!-- START FOOTER -->
+    <footer>
+        <div class="footer-top text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6  text-center ">
+                        <h4 class="navbar-brand">The Rise<span class="dot">.</span></h4>
+                        <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                            roots in a piece of classical Latin literature from 45 BC, making it over 2000 years
+                            old.
+                        </p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p class="mb-0">Copyright@2024.All Rights Reserved</p>
+        </div>
+    </footer>
+    <!-- END FOOTER -->
+
+
+
+    <!-- START MODAL -->
+    <div class="modal fade" id="contact_form" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-body p-0">
+                    <div class="container-fluid">
+                        <div class="row gy-4">
+                            <div class="col-lg-4 col-sm-12 bg-cover"
+                                style="background-image: url(assests/img/c2.jpg); min-height: 300px;">
+                            </div>
+                            <div class="col-lg-8">
+                                <form class="p-lg-5 col-12 row g-3">
+                                    <div class="col-12">
+                                        <h1>Get In Touch</h1>
+                                        <p>Feel free to contact us, and we will get back to you as soon as possible.</p>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <label for="userName" class="form-label">First Name</label>
+                                        <input type="text" class="form-control" id="userName" placeholder="Joe"
+                                            aria-describedby="emailHelp">
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <label for="userName" class="form-label">Last Name</label>
+                                        <input type="text" class="form-control" id="userName" placeholder="sachanwanger"
+                                            aria-describedby="emailHelp">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="userName" class="form-label">Email adress</label>
+                                        <input type="email" class="form-control" id="userName"
+                                            placeholder="Joee@example.com" aria-describedby="emailHelp">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="exampleinputemail" class="form-label">Enter Message</label>
+                                        <textarea name="" placeholder="This is looking great and nice"
+                                            class="form-control" id="" rows="4"> </textarea>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit " class="btn btn-brand">Send Message</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- END MODAL -->
+
+
+
+
+    <script src="assests/plugins/bootstrap-5.2.3/jquery.min.js"></script>
+    <script src="assests/plugins/fontawesome-6.4.2/js/all.min.js"></script>
+    <script src="assests/plugins/bootstrap-5.2.3/js/bootstrap.bundle.min.js"></script>
+    <script src="assests/plugins/owl_carousle/owl.carousel.min.js"></script>
+    <script src="assests/plugins/owl_carousle/"></script>
+    <script>
+        $(document).ready(function () {
+            $('#projects-slider').owlCarousel({
+                loop: true,
+                nav: false,
+                items: 2,
+                dots: true,
+                center: true,
+                autoplay: true,
+                smartSpeed: 600,
+                autoplayTimeout: 4000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    768: {
+                        items: 2,
+                        margin: 8
+                    }
+                }
+            });
+
+
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            $(".reviews-slider").owlCarousel({
+                loop: true,
+                nav: false,
+                dots: true,
+                smartSpeed: 900,
+                items: 1,
+                autoplay: true,
+                autoplayTimeout: 4000,
+            });
+        });
+
+    </script>
+
+</body>
+
+</html>
